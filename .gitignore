@@ -1,0 +1,5 @@
+*.o
+*~
+# 忽略编译产生的可执行文件
+bomb
+datalab-handout/bits
